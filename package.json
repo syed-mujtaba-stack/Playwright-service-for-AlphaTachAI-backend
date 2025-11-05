@@ -1,0 +1,43 @@
+{
+  "name": "uspto-scraper-service",
+  "version": "1.0.0",
+  "description": "Production-ready TypeScript Playwright service for scraping USPTO trademark data",
+  "main": "pages/api/scrape.ts",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "deploy": "vercel --prod"
+  },
+  "dependencies": {
+    "next": "^14.0.0",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "playwright-core": "^1.40.0",
+    "@sparticuz/chromium": "^119.0.0",
+    "cheerio": "^1.0.0-rc.12",
+    "zod": "^3.22.0"
+  },
+  "devDependencies": {
+    "@types/cheerio": "^0.22.35",
+    "@types/node": "^20.0.0",
+    "@types/react": "^18.0.0",
+    "@types/react-dom": "^18.0.0",
+    "typescript": "^5.0.0",
+    "vercel": "^32.0.0"
+  },
+  "keywords": [
+    "uspto",
+    "trademark",
+    "scraper",
+    "playwright",
+    "typescript",
+    "vercel"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
